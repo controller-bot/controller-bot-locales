@@ -1,6 +1,31 @@
 language_name: English
 is_enabled: true
 
+web_login:
+  request: |
+    <b>Sign in to the ControllerBot website</b>
+
+    Code on the website: <code>${code}</code>
+    IP address: ${ip}
+    Browser: ${browser}
+
+    Confirm only if you opened the website yourself and the codes match. If someone else sent you this link, choose Reject.
+  confirm: Confirm
+  reject: Reject
+  confirmed: |
+    <b>Your website sign-in code: <code>${code}</code></b>
+
+    Enter this code on the ControllerBot website: ${site}
+    The code expires in 5 minutes.
+
+    Do not share this code or forward this message. ControllerBot staff will never ask for your code.
+
+    If you did not open the website yourself, press the button below.
+  rejected: Website sign-in rejected.
+  close_all: This wasn't me — close all website sessions
+  closed_all: All website sessions are closed. To sign in again, open the website and start a new sign-in.
+  expired: This sign-in link has expired or has already been used. Open the website and start again.
+
 move: |
   All the main functions like creating and editing posts, view stats and scheduled posts were moved to connected bots, so you no longer need to switch between your bot and Controller Bot every time!
 
